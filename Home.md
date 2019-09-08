@@ -31,5 +31,8 @@ The target architecture is shown in the picture below:
 
 https://drive.google.com/open?id=1uN7H3od9X4Ufwh7ZkWK8TWmsNuLMZVIZ
 
+A sample dashboard is shown hereafter:
 
+https://drive.google.com/open?id=1HKsU52o24LwM93rKml0g8Z7K8T3KcBjy
 
+![](https://drive.google.com/open?id=1HKsU52o24LwM93rKml0g8Z7K8T3KcBjy)
