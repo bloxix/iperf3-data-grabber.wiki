@@ -25,4 +25,8 @@ be downloaded here: https://iperf.fr/iperf-download.php and jq https://stedolan.
 [-r runs]      specifies the number of test runs the tool will carry out. Default is one.    
 ##############################################################################################
 
+The target architecture is shown in the picture below:
+
+![](https://drive.google.com/open?id=1uN7H3od9X4Ufwh7ZkWK8TWmsNuLMZVIZ)
+
 
